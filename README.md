@@ -1,4 +1,4 @@
-# SAMSUL STORE - Render
+# IBM STORE - Render
 
 Website toko mobile-first yang terhubung ke KOALASTORE.DIGI API.
 
