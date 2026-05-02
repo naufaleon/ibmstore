@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAMSUL STORE</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <button id="openMenu" class="icon-btn">☰</button>
+      <h1>SAMSUL STORE</h1>
+      <button class="icon-btn">🕵️</button>
+    </header>
+
+    <aside id="drawer" class="drawer">
+      <div class="brand"><span class="logo">🛒</span><b>SAMSUL STORE</b></div>
+      <button id="closeMenu" class="close">☰</button>
+      <nav>
+        <a class="active" data-page="home">🏠 Home</a>
+        <a data-page="products">📦 Produk</a>
+        <a data-page="orders">🔄 Riwayat</a>
+        <a data-page="voucher">🏷️ Voucher</a>
+        <a data-page="rank">⭐ Peringkat</a>
+        <a data-page="info">🔔 Informasi</a>
+        <a data-page="deposit">💳 Deposit</a>
+      </nav>
+    </aside>
+
+    <main>
+      <section id="homePage" class="page active">
+        <section class="balance-card">
+          <div><small>Saldo Akun</small><strong id="balance">Rp 0</strong></div>
+          <div class="divider"></div>
+          <div><small>Point Akun</small><strong>0</strong></div>
+          <button class="deposit-btn">▦<br>DEPOSIT</button>
+        </section>
+
+        <section class="quick-card">
+          <button data-page="orders">📜<span>Riwayat</span></button>
+          <button data-page="voucher">🎟️<span>Voucher</span></button>
+          <button data-page="rank">⭐<span>Peringkat</span></button>
+        </section>
+
+        <h2>Kategori</h2>
+        <div id="categoryList" class="category-list"></div>
+
+        <h2>Produk Sekilas</h2>
+        <div id="featuredProducts" class="product-grid"></div>
+      </section>
+
+      <section id="productsPage" class="page">
+        <h2>Produk</h2>
+        <div class="search-row"><input id="searchInput" placeholder="Cari produk..." /><button id="searchBtn">Cari</button></div>
+        <div id="productList" class="product-list"></div>
+      </section>
+
+      <section id="detailPage" class="page">
+        <button class="back-btn" data-page="products">← Kembali</button>
+        <div id="productDetail"></div>
+      </section>
+
+      <section id="ordersPage" class="page"><h2>Riwayat Order</h2><div id="ordersList" class="order-list"></div></section>
+      <section id="voucherPage" class="page center"><h2>Voucher</h2><p>Belum tersedia.</p></section>
+      <section id="rankPage" class="page center"><h2>Peringkat</h2><p>Belum tersedia.</p></section>
+      <section id="infoPage" class="page center"><h2>Informasi</h2><p>SAMSUL STORE terhubung ke KOALASTORE API.</p></section>
+      <section id="depositPage" class="page center"><h2>Deposit</h2><p>Deposit masih mengikuti sistem Koalastore.</p></section>
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="active" data-page="home">🏠<span>Home</span></button>
+      <button data-page="products">📦<span>Produk</span></button>
+      <button data-page="rank">⭐<span>Peringkat</span></button>
+      <button data-page="profile">🕵️<span>Profil</span></button>
+    </nav>
+
+    <div id="toast"></div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
